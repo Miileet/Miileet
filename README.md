@@ -25,6 +25,8 @@ Estudiante de la UTN. Enfocado en el desarrollo web full-stack, diseño de APIs 
 ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-161B22?style=for-the-badge&logo=sequelize&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-161B22?style=for-the-badge&logo=ejs&logoColor=white)
 
 ### Control de Versiones y Despliegue
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=white)
