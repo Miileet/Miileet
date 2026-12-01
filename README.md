@@ -1,4 +1,4 @@
-### Hola, soy Santiago
+### Hola, soy Palo
 
 Estudiante de la UTN. Enfocado en el desarrollo web full-stack, diseño de APIs y arquitectura de bases de datos.
 
